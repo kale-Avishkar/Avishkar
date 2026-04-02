@@ -1,0 +1,311 @@
+/* ══ SHARED PAGE STYLES (each page imports this) ═════ */
+.page { padding-top: var(--nav-h); }
+
+/* ── PAGE HEADER ─────────────────────────────── */
+.pageHeader {
+  padding: 72px 0 64px;
+  border-bottom: 1px solid var(--border);
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--fg-3);
+  margin-bottom: 40px;
+}
+
+.breadcrumb a { color: var(--fg-2); transition: color 0.2s; }
+.breadcrumb a:hover { color: var(--accent); }
+
+.pageHeaderGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: end;
+}
+
+.pageTitle {
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(3rem, 7vw, 6rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.045em;
+  color: var(--fg);
+}
+
+.outline {
+  color: transparent;
+  -webkit-text-stroke: 1.5px var(--fg-3);
+}
+
+.pageIntro {
+  font-size: 1.05rem;
+  color: var(--fg-2);
+  line-height: 1.75;
+  max-width: 480px;
+  padding-bottom: 8px;
+}
+
+/* ── SHARED TAG ─────────────────────────────── */
+.tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: var(--accent-dim);
+  border: 1px solid rgba(201,255,71,0.18);
+  padding: 5px 12px;
+  border-radius: 999px;
+}
+
+/* ── SHARED SECTION TITLE ───────────────────── */
+.sectionTitle {
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--fg);
+}
+
+/* ── BUTTONS ─────────────────────────────────── */
+.btnLime {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  background: var(--accent);
+  color: var(--bg);
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: 999px;
+  transition: opacity 0.2s, transform 0.2s;
+}
+.btnLime:hover { opacity: 0.82; transform: translateY(-2px); }
+
+.btnOutline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  background: transparent;
+  color: var(--fg);
+  font-size: 14px;
+  font-weight: 600;
+  border: 1px solid var(--border-2);
+  border-radius: 999px;
+  transition: background 0.2s, transform 0.2s;
+}
+.btnOutline:hover { background: rgba(255,255,255,0.05); transform: translateY(-2px); }
+
+/* ── BIO SECTION ─────────────────────────────── */
+.bio { padding: 80px 0; border-bottom: 1px solid var(--border); }
+
+.bioGrid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.bioLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  position: sticky;
+  top: calc(var(--nav-h) + 24px);
+}
+
+.profileBlock {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+}
+
+.profileAvatar {
+  width: 80px;
+  height: 80px;
+  background: var(--accent);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 1.5rem;
+  color: var(--bg);
+}
+
+.profileInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.profileInfo strong {
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--fg);
+}
+
+.profileInfo span {
+  font-size: 12px;
+  color: var(--fg-2);
+}
+
+.highlights { display: flex; flex-direction: column; gap: 0; }
+
+.highlightItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.highlightItem:last-child { border-bottom: none; }
+
+.highlightDot {
+  width: 6px;
+  height: 6px;
+  background: var(--accent);
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-top: 7px;
+}
+
+.highlightItem strong {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--fg);
+  margin-bottom: 2px;
+}
+
+.highlightItem p {
+  font-size: 12px;
+  color: var(--fg-2);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.bioRight {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.bioRight p {
+  font-size: 15.5px;
+  color: var(--fg-2);
+  line-height: 1.82;
+}
+
+.bioRight strong { color: var(--fg); font-weight: 600; }
+
+.bioActions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+/* ── APPROACH SECTION ───────────────────────── */
+.approach { padding: 80px 0; background: var(--bg-2); }
+
+.approachHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 48px;
+}
+
+.approachGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.approachCard {
+  background: var(--bg-card);
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: background 0.2s;
+}
+
+.approachCard:hover { background: var(--bg-hover); }
+
+.approachNum {
+  font-family: 'Syne', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+}
+
+.approachCard h3 {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--fg);
+  letter-spacing: -0.01em;
+}
+
+.approachCard p {
+  font-size: 14px;
+  color: var(--fg-2);
+  line-height: 1.72;
+}
+
+/* ── TOUCH TARGETS ──────────────────────── */
+.btnLime, .btnOutline {
+  min-height: 48px;
+  justify-content: center;
+}
+
+/* ── RESPONSIVE ──────────────────────── */
+@media (max-width: 860px) {
+  .pageHeaderGrid { grid-template-columns: 1fr; gap: 20px; }
+  .pageIntro { max-width: 100%; }
+  .bioGrid { grid-template-columns: 1fr; gap: 36px; }
+  .bioLeft { position: static; }
+  .profileBlock { flex-direction: row; align-items: center; text-align: left; padding: 18px; }
+  .approachGrid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 640px) {
+  .pageHeader { padding: 40px 0 36px; }
+  .breadcrumb { margin-bottom: 24px; }
+  .pageTitle { font-size: clamp(2.4rem, 12vw, 3.4rem); }
+  .pageIntro { font-size: 0.95rem; }
+
+  .bio { padding: 48px 0; }
+  .profileBlock { flex-direction: column; align-items: center; text-align: center; }
+  .bioRight p { font-size: 14.5px; }
+  .bioActions { flex-direction: column; }
+  .bioActions a { width: 100%; text-align: center; }
+
+  .approach { padding: 48px 0; }
+  .approachCard { padding: 24px 20px; }
+  .approachCard h3 { font-size: 1rem; }
+}
+
+@media (max-width: 400px) {
+  .pageTitle { font-size: clamp(2rem, 14vw, 2.8rem); }
+  .profileAvatar { width: 64px; height: 64px; font-size: 1.2rem; }
+}
