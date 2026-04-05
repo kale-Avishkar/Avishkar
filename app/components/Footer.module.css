@@ -1,6 +1,6 @@
 .footer {
   border-top: 1px solid var(--border);
-  background: var(--bg-2);
+  background: var(--bg);
 }
 
 .inner {
@@ -32,7 +32,7 @@
   border-radius: 8px;
   display: grid;
   place-items: center;
-  font-family: 'Syne', sans-serif;
+  font-family: 'Plus Jakarta Sans', sans-serif;
   font-weight: 800;
   font-size: 13px;
   color: var(--bg);
@@ -40,7 +40,7 @@
 }
 
 .name {
-  font-family: 'Syne', sans-serif;
+  font-family: 'Plus Jakarta Sans', sans-serif;
   font-weight: 700;
   font-size: 15px;
   color: var(--fg);

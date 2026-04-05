@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
@@ -8,6 +8,12 @@ export const metadata: Metadata = {
   description: "Avishkar Narendra Kale — Founder at EatEpic, MSSU Innovation Fellow, AgriTech entrepreneur building scalable solutions from Nagpur, India.",
   keywords: ["Avishkar Kale", "EatEpic", "AgriTech", "Founder", "MSSU Fellow", "Nagpur"],
   authors: [{ name: "Avishkar Narendra Kale" }],
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 1,
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

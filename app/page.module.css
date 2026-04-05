@@ -16,9 +16,11 @@
   content: '';
   position: absolute;
   top: 0; right: 0;
-  width: 50%;
+  width: 70%;
   height: 100%;
-  background: radial-gradient(ellipse 80% 60% at 100% 0%, rgba(201,255,71,0.04) 0%, transparent 70%);
+  background: 
+    radial-gradient(ellipse 40% 50% at 80% 10%, rgba(140,82,255,0.18) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 40% at 100% 40%, rgba(217,255,49,0.08) 0%, transparent 70%);
   pointer-events: none;
 }
 
@@ -42,18 +44,17 @@
 
 .heroLabel {
   font-size: 11px;
-  font-weight: 700;
+  font-weight: 800;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--fg-2);
+  color: var(--accent);
   margin-bottom: 32px;
 }
 
 .heroName {
-  font-family: 'Syne', sans-serif;
   font-weight: 800;
-  line-height: 0.92;
-  letter-spacing: -0.045em;
+  line-height: 0.95;
+  letter-spacing: -0.05em;
   margin-bottom: 48px;
 }
 
@@ -64,8 +65,11 @@
 }
 
 .heroNameOutline {
-  color: transparent;
-  -webkit-text-stroke: 1.5px var(--fg-3);
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: -0.02em;
 }
 
 .heroCta {
@@ -86,11 +90,12 @@
 .heroCard {
   background: var(--bg-card);
   border: 1px solid var(--border);
-  border-radius: 16px;
-  padding: 24px;
+  border-radius: 24px;
+  padding: 32px;
   display: flex;
   flex-direction: column;
   gap: 24px;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.05), inset 0 0 40px rgba(255,255,255,0.01);
 }
 
 .heroBadge {
@@ -141,7 +146,7 @@
 .heroRole:last-child { border-bottom: none; padding-bottom: 0; }
 
 .heroRoleNum {
-  font-family: 'Syne', sans-serif;
+  font-family: 'Plus Jakarta Sans', sans-serif;
   font-size: 11px;
   font-weight: 700;
   color: var(--fg-3);
@@ -217,16 +222,20 @@
   gap: 8px;
   padding: 13px 24px;
   background: var(--accent);
-  color: var(--bg);
-  font-size: 14px;
-  font-weight: 700;
+  color: #000000;
+  font-size: 14.5px;
+  font-weight: 800;
   border-radius: 999px;
-  transition: opacity 0.2s, transform 0.2s;
+  transition: all 0.25s var(--ease-out);
   flex-shrink: 0;
   letter-spacing: 0.01em;
+  box-shadow: 0 0 20px rgba(217, 255, 49, 0.4);
 }
 
-.btnPrimary:hover { opacity: 0.82; transform: translateY(-2px); }
+.btnPrimary:hover { 
+  transform: translateY(-2px); 
+  box-shadow: 0 0 28px rgba(217, 255, 49, 0.6);
+}
 
 .btnGhost {
   display: inline-flex;
@@ -235,17 +244,18 @@
   padding: 13px 24px;
   background: transparent;
   color: var(--fg);
-  font-size: 14px;
+  font-size: 14.5px;
   font-weight: 600;
   border: 1px solid var(--border-2);
   border-radius: 999px;
-  transition: background 0.2s, border-color 0.2s, transform 0.2s;
+  transition: background 0.25s, border-color 0.25s, transform 0.25s, box-shadow 0.25s;
 }
 
 .btnGhost:hover {
-  background: rgba(255,255,255,0.05);
-  border-color: rgba(255,255,255,0.2);
+  background: rgba(255,255,255,0.08);
+  border-color: rgba(255,255,255,0.3);
   transform: translateY(-2px);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
 }
 
 /* ── STATS ────────────────────────────────────────── */
@@ -271,7 +281,7 @@
 .statItem:last-child { border-right: none; }
 
 .statNum {
-  font-family: 'Syne', sans-serif;
+  font-family: 'Plus Jakarta Sans', sans-serif;
   font-size: 2.8rem;
   font-weight: 800;
   color: var(--fg);
@@ -333,61 +343,72 @@
 .workCard {
   background: var(--bg-card);
   border: 1px solid var(--border);
-  border-radius: 16px;
+  border-radius: 24px;
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  transition: border-color 0.25s, transform 0.25s;
+  transition: all 0.35s var(--ease-out);
   position: relative;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.05), 0 0 0 transparent;
 }
 
 .workCard:hover {
-  border-color: rgba(255,255,255,0.15);
+  border-color: rgba(255,255,255,0.2);
   transform: translateY(-4px);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.08), 0 12px 40px rgba(0,0,0,0.8);
 }
 
 .workCardVisual {
-  height: 180px;
+  height: 200px;
   position: relative;
   overflow: hidden;
   display: flex;
   align-items: flex-end;
-  padding: 20px;
+  padding: 24px;
 }
 
 .workCardAccent {
   position: absolute;
-  width: 120px;
-  height: 120px;
+  width: 140px;
+  height: 140px;
   border-radius: 50%;
-  top: -20px;
-  right: -20px;
-  opacity: 0.5;
-  filter: blur(60px);
+  top: -30px;
+  right: -30px;
+  opacity: 0.6;
+  filter: blur(70px);
+  transition: all 0.4s var(--ease-out);
+}
+
+.workCard:hover .workCardAccent {
+  transform: scale(1.2);
+  opacity: 0.8;
 }
 
 .workCardNum {
-  font-family: 'Syne', sans-serif;
-  font-size: 5rem;
+  font-size: 6rem;
   font-weight: 800;
-  color: rgba(255,255,255,0.06);
+  color: rgba(255,255,255,0.04);
   letter-spacing: -0.06em;
   line-height: 1;
   position: relative;
   z-index: 1;
+  transition: color 0.4s;
+}
+
+.workCard:hover .workCardNum {
+  color: rgba(255,255,255,0.08);
 }
 
 .workCardBody {
-  padding: 24px;
+  padding: 28px;
   flex: 1;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 12px;
 }
 
 .workCardName {
-  font-family: 'Syne', sans-serif;
-  font-size: 1.3rem;
+  font-size: 1.4rem;
   font-weight: 800;
   color: var(--fg);
   letter-spacing: -0.02em;
@@ -452,7 +473,7 @@
 }
 
 .pullQuote {
-  font-family: 'Syne', sans-serif;
+  font-family: 'Plus Jakarta Sans', sans-serif;
   font-size: clamp(1.5rem, 2.8vw, 2.1rem);
   font-weight: 700;
   color: var(--fg);
@@ -528,7 +549,7 @@
 @media (max-width: 640px) {
   .hero { min-height: unset; padding-bottom: 0; }
   .heroGrid { padding: 32px 20px 24px; }
-  .heroNameLine { font-size: clamp(2.8rem, 13vw, 4.2rem); }
+  .heroNameLine { font-size: clamp(2.2rem, 11vw, 3.6rem); }
   .heroName { margin-bottom: 28px; }
   .heroCta { gap: 10px; }
   .heroCta a { width: 100%; justify-content: center; }
@@ -557,6 +578,6 @@
 }
 
 @media (max-width: 400px) {
-  .heroNameLine { font-size: clamp(2.4rem, 15vw, 3.4rem); }
+  .heroNameLine { font-size: clamp(1.8rem, 10vw, 2.5rem); }
   .statNum { font-size: 1.8rem; }
 }

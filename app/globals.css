@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Syne:wght@500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap');
 
 /* ── RESET ─────────────────────────────────────────── */
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
@@ -9,7 +9,7 @@ html {
   overflow-x: hidden;
 }
 body {
-  font-family: 'Inter', system-ui, sans-serif;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
   background: var(--bg);
   color: var(--fg);
   line-height: 1.65;
@@ -28,29 +28,36 @@ img, svg { display: block; max-width: 100%; }
 /* ── DESIGN TOKENS ────────────────────────────────── */
 :root {
   /* Backgrounds */
-  --bg:        #09090c;
-  --bg-2:      #111116;
-  --bg-card:   #16161e;
-  --bg-hover:  #1c1c26;
+  --bg:        #000000;
+  --bg-2:      #0A0A0A;
+  --bg-card:   #0A0A0A;
+  --bg-hover:  #141414;
 
-  /* Accent — electric lime */
-  --accent:      #c9ff47;
-  --accent-dim:  rgba(201,255,71,0.1);
-  --accent-mid:  rgba(201,255,71,0.25);
+  /* Accents */
+  --accent:      #D9FF31;
+  --accent-dim:  rgba(217, 255, 49, 0.1);
+  --accent-mid:  rgba(217, 255, 49, 0.25);
+  
+  --accent-purple:      #8C52FF;
+  --accent-purple-dim:  rgba(140, 82, 255, 0.1);
 
   /* Text */
-  --fg:    #f0ede6;
-  --fg-2:  #7a7870;
-  --fg-3:  #3a3835;
+  --fg:    #FFFFFF;
+  --fg-2:  #A1A1AA;
+  --fg-3:  #52525A;
 
   /* Borders */
-  --border:   rgba(255,255,255,0.07);
+  --border:   rgba(255,255,255,0.08); /* 8% white */
   --border-2: rgba(255,255,255,0.12);
 
   /* Misc */
-  --nav-h: 68px;
+  --nav-h: 76px;
   --ease-out:    cubic-bezier(0.16, 1, 0.3, 1);
   --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.font-serif {
+  font-family: 'Playfair Display', serif;
 }
 
 /* ── SCROLLBAR ────────────────────────────────────── */
